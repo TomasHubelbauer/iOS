@@ -655,6 +655,12 @@
 "nfc.read.error.not_home_assistant" = "Το NFC tag δεν είναι tag του Home Assistant";
 "nfc.read.error.tag_invalid" = "Το NFC tag δεν είναι έγκυρο";
 "nfc.read.start_message" = "Κρατήστε το %@ κοντά σε ένα NFC tag";
+"nfc.tag_approval.allow_always" = "Allow Always";
+"nfc.tag_approval.allow_once" = "Allow Once";
+"nfc.tag_approval.copy_tag" = "Copy tag";
+"nfc.tag_approval.description" = "Send this tag to Home Assistant to perform the automation attached to it.";
+"nfc.tag_approval.tag_id.title" = "Tag identifier";
+"nfc.tag_approval.title" = "Allow Sending?";
 "nfc.tag_read" = "Ανάγνωση NFC tag";
 "nfc.write.error.capacity" = "Το NFC tag έχει ανεπαρκή χωρητικότητα: χρειάζεται %ld αλλά έχει μόνο %ld";
 "nfc.write.error.invalid_format" = "Το NFC tag δεν έχει μορφή NDEF";
@@ -988,6 +994,8 @@
 "settings.developer.annoying_background_notifications.title" = "Ενοχλητικές πληροφορίες υποβάθρου";
 "settings.developer.camera_notification.notification.body" = "Αναπτύξτε το για να εμφανιστεί η επέκταση περιεχομένου της κάμερας";
 "settings.developer.camera_notification.title" = "Εμφάνιση επέκτασης περιεχομένου ειδοποιήσεων κάμερας";
+"settings.developer.clear_allowed_tags.complete.title" = "Approved tags cleared";
+"settings.developer.clear_allowed_tags.title" = "Clear approved tags";
 "settings.developer.copy_realm.alert.message" = "Αντιγράφηκε Realm από %@ σε %@";
 "settings.developer.copy_realm.alert.title" = "Το Realm αντιγράφηκε";
 "settings.developer.copy_realm.title" = "Αντιγράψτε το Realm από την ομάδα εφαρμογών στα Έγγραφα";
@@ -1255,6 +1263,13 @@
 "share_extension.entered_placeholder" = "'εισήχθη' σε συμβάν";
 "share_extension.error.title" = "Αδυναμία αποστολής";
 "shortcut_item.open_settings.title" = "Ανοιγμα ρυθμίσεων";
+"tags.allowed.delete_all" = "Delete all";
+"tags.allowed.delete_all.confirm.button" = "Delete all";
+"tags.allowed.delete_all.confirm.title" = "Delete all allowed tags?";
+"tags.allowed.empty" = "No allowed tags";
+"tags.allowed.footer" = "Allowed tags can be sent to Home Assistant without asking for approval each time. Swipe left on a tag to delete it.";
+"tags.allowed.title" = "Allowed tags";
+"tags.title" = "Tags";
 "thread.active_operational_data_set.title" = "Σύνολο ενεργών επιχειρησιακών δεδομένων";
 "thread.border_agent_id.title" = "Border Agent ID";
 "thread.credentials.share_credentials.no_credentials_message" = "Βεβαιωθείτε ότι έχετε συνδεθεί με το λογαριασμό σας στο iCloud, ο οποίος είναι ιδιοκτήτης ενός Σπιτιού στο Apple Home.";

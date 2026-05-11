@@ -655,6 +655,12 @@ Currently mTLS is only supported on iOS 17+, it may present issues related to di
 "nfc.read.error.not_home_assistant" = "NFC 태그가 Home Assistant 태그가 아닙니다.";
 "nfc.read.error.tag_invalid" = "NFC 태그가 잘못되었습니다.";
 "nfc.read.start_message" = "%@을(를) NFC 태그 근처에 두십시오.";
+"nfc.tag_approval.allow_always" = "Allow Always";
+"nfc.tag_approval.allow_once" = "Allow Once";
+"nfc.tag_approval.copy_tag" = "Copy tag";
+"nfc.tag_approval.description" = "Send this tag to Home Assistant to perform the automation attached to it.";
+"nfc.tag_approval.tag_id.title" = "Tag identifier";
+"nfc.tag_approval.title" = "Allow Sending?";
 "nfc.tag_read" = "NFC 태그 읽기";
 "nfc.write.error.capacity" = "NFC 태그의 용량이 부족합니다: %ld가 필요하지만 %ld만 있습니다.";
 "nfc.write.error.invalid_format" = "NFC 태그가 NDEF 형식이 아닙니다.";
@@ -988,6 +994,8 @@ Home Assistant is open source, advocates for privacy and runs locally in your ho
 "settings.developer.annoying_background_notifications.title" = "성가신 배경 정보";
 "settings.developer.camera_notification.notification.body" = "확장하면 카메라 콘텐츠 확장이 표시됩니다.";
 "settings.developer.camera_notification.title" = "카메라 알림 콘텐츠 확장 표시";
+"settings.developer.clear_allowed_tags.complete.title" = "Approved tags cleared";
+"settings.developer.clear_allowed_tags.title" = "Clear approved tags";
 "settings.developer.copy_realm.alert.message" = "%@에서 %@로 Realm을 복사했습니다.";
 "settings.developer.copy_realm.alert.title" = "Realm을 복사했습니다.";
 "settings.developer.copy_realm.title" = "앱 그룹에서 문서로 Realm 복사";
@@ -1255,6 +1263,13 @@ Home Assistant is open source, advocates for privacy and runs locally in your ho
 "share_extension.entered_placeholder" = "이벤트에서 '입력됨'";
 "share_extension.error.title" = "보낼 수 없음";
 "shortcut_item.open_settings.title" = "설정 열기";
+"tags.allowed.delete_all" = "Delete all";
+"tags.allowed.delete_all.confirm.button" = "Delete all";
+"tags.allowed.delete_all.confirm.title" = "Delete all allowed tags?";
+"tags.allowed.empty" = "No allowed tags";
+"tags.allowed.footer" = "Allowed tags can be sent to Home Assistant without asking for approval each time. Swipe left on a tag to delete it.";
+"tags.allowed.title" = "Allowed tags";
+"tags.title" = "Tags";
 "thread.active_operational_data_set.title" = "활성 운영 데이터 세트";
 "thread.border_agent_id.title" = "Border Agent ID";
 "thread.credentials.share_credentials.no_credentials_message" = "Apple Home의 홈 소유자인 iCloud 계정으로 로그인했는지 확인하세요.";

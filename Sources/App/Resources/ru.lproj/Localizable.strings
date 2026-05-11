@@ -655,6 +655,12 @@
 "nfc.read.error.not_home_assistant" = "NFC-метка не является тегом Home Assistant";
 "nfc.read.error.tag_invalid" = "NFC-метка недействительна";
 "nfc.read.start_message" = "Держите %@ рядом с NFC-меткой";
+"nfc.tag_approval.allow_always" = "Разрешать всегда";
+"nfc.tag_approval.allow_once" = "Разрешить однократно";
+"nfc.tag_approval.copy_tag" = "Copy tag";
+"nfc.tag_approval.description" = "Отправьте эту метку в Home Assistant, чтобы выполнить связанную с ним автоматизацию.";
+"nfc.tag_approval.tag_id.title" = "Tag identifier";
+"nfc.tag_approval.title" = "Разрешить отправку?";
 "nfc.tag_read" = "Чтение NFC-метки";
 "nfc.write.error.capacity" = "NFC-метка имеет недостаточную емкость: требуется %ld, но есть только %ld";
 "nfc.write.error.invalid_format" = "NFC-метка не является форматом NDEF (формат обмена данными NFC)";
@@ -988,6 +994,8 @@ Home Assistant — это приложение с открытым исходн�
 "settings.developer.annoying_background_notifications.title" = "Раздражающая справочная информация";
 "settings.developer.camera_notification.notification.body" = "Разверните, чтобы отобразить расширение содержимого камеры";
 "settings.developer.camera_notification.title" = "Показать расширение содержимого уведомления камеры";
+"settings.developer.clear_allowed_tags.complete.title" = "Approved tags cleared";
+"settings.developer.clear_allowed_tags.title" = "Clear approved tags";
 "settings.developer.copy_realm.alert.message" = "Realm скопирована из %@ в %@";
 "settings.developer.copy_realm.alert.title" = "Realm скопирована";
 "settings.developer.copy_realm.title" = "Копировать Realm из группы приложения в документы";
@@ -1255,6 +1263,13 @@ Home Assistant — это приложение с открытым исходн�
 "share_extension.entered_placeholder" = "'entered' в событии";
 "share_extension.error.title" = "Не удалось отправить";
 "shortcut_item.open_settings.title" = "Открыть настройки";
+"tags.allowed.delete_all" = "Удалить все";
+"tags.allowed.delete_all.confirm.button" = "Удалить все";
+"tags.allowed.delete_all.confirm.title" = "Удалить все разрешенные метки?";
+"tags.allowed.empty" = "Нет разрешенных меток";
+"tags.allowed.footer" = "Разрешенные метки можно отправлять в Home Assistant без необходимости каждый раз запрашивать подтверждение. Чтобы удалить метку, смахните её влево.";
+"tags.allowed.title" = "Разрешенные метки";
+"tags.title" = "Метки";
 "thread.active_operational_data_set.title" = "Активный набор оперативных данных";
 "thread.border_agent_id.title" = "Идентификатор граничного агента";
 "thread.credentials.share_credentials.no_credentials_message" = "Убедитесь, что вы вошли в систему под своей учётной записью iCloud, которая является владельцем дома в приложении \"Дом\".";

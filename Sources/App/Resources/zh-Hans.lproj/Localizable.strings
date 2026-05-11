@@ -655,6 +655,12 @@
 "nfc.read.error.not_home_assistant" = "NFC 标签不是 Home Assistant 联动标签";
 "nfc.read.error.tag_invalid" = "NFC 标签无效";
 "nfc.read.start_message" = "将你的%@持续靠近一个 NFC 标签";
+"nfc.tag_approval.allow_always" = "Allow Always";
+"nfc.tag_approval.allow_once" = "Allow Once";
+"nfc.tag_approval.copy_tag" = "Copy tag";
+"nfc.tag_approval.description" = "Send this tag to Home Assistant to perform the automation attached to it.";
+"nfc.tag_approval.tag_id.title" = "Tag identifier";
+"nfc.tag_approval.title" = "Allow Sending?";
 "nfc.tag_read" = "NFC 标签读取";
 "nfc.write.error.capacity" = "NFC 标签容量不足：需要 %ld 但只有 %ld";
 "nfc.write.error.invalid_format" = "NFC 标签不是 NDEF 格式";
@@ -985,6 +991,8 @@ Home Assistant 是开源的，倡导隐私保护，并在您的家中本地运�
 "settings.developer.annoying_background_notifications.title" = "烦人的背景信息";
 "settings.developer.camera_notification.notification.body" = "展开以显示相机内容扩展";
 "settings.developer.camera_notification.title" = "显示相机通知内容扩展";
+"settings.developer.clear_allowed_tags.complete.title" = "Approved tags cleared";
+"settings.developer.clear_allowed_tags.title" = "Clear approved tags";
 "settings.developer.copy_realm.alert.message" = "从%@复制区域到%@";
 "settings.developer.copy_realm.alert.title" = "当前区域已复制";
 "settings.developer.copy_realm.title" = "将应用组中的内容复制到文档";
@@ -1252,6 +1260,13 @@ Home Assistant 是开源的，倡导隐私保护，并在您的家中本地运�
 "share_extension.entered_placeholder" = "“进入”事件";
 "share_extension.error.title" = "无法发送";
 "shortcut_item.open_settings.title" = "打开设置";
+"tags.allowed.delete_all" = "Delete all";
+"tags.allowed.delete_all.confirm.button" = "Delete all";
+"tags.allowed.delete_all.confirm.title" = "Delete all allowed tags?";
+"tags.allowed.empty" = "No allowed tags";
+"tags.allowed.footer" = "Allowed tags can be sent to Home Assistant without asking for approval each time. Swipe left on a tag to delete it.";
+"tags.allowed.title" = "Allowed tags";
+"tags.title" = "Tags";
 "thread.active_operational_data_set.title" = "活动操作数据集";
 "thread.border_agent_id.title" = "边界代理 ID";
 "thread.credentials.share_credentials.no_credentials_message" = "确保您已使用 Apple Home 中家庭所有者的 iCloud 账户登录。";

@@ -655,6 +655,12 @@
 "nfc.read.error.not_home_assistant" = "NFC 標籤並非 Home Assistant 標籤";
 "nfc.read.error.tag_invalid" = "NFC 標籤無效";
 "nfc.read.start_message" = "%@";
+"nfc.tag_approval.allow_always" = "總是允許";
+"nfc.tag_approval.allow_once" = "允許一次";
+"nfc.tag_approval.copy_tag" = "複製標籤";
+"nfc.tag_approval.description" = "將此標籤傳送至 Home Assistant 以執行與其關聯的自動化。";
+"nfc.tag_approval.tag_id.title" = "標籤識別";
+"nfc.tag_approval.title" = "允許傳送？";
 "nfc.tag_read" = "NFC 標籤讀取";
 "nfc.write.error.capacity" = "NFC 標籤容量不足：需要 %ld 但僅剩下 %ld";
 "nfc.write.error.invalid_format" = "非 NDEF 格式 NFC 標籤";
@@ -988,6 +994,8 @@ Home Assistant 為開源軟體、倡導隱私保護並於您的家中進行本�
 "settings.developer.annoying_background_notifications.title" = "惱人的背景資訊";
 "settings.developer.camera_notification.notification.body" = "展開以顯示鏡頭內容擴充";
 "settings.developer.camera_notification.title" = "顯示鏡頭通知內容擴充";
+"settings.developer.clear_allowed_tags.complete.title" = "核准標籤已清除";
+"settings.developer.clear_allowed_tags.title" = "清除已核准標籤";
 "settings.developer.copy_realm.alert.message" = "複製範圍 %@ 至 %@";
 "settings.developer.copy_realm.alert.title" = "複製範圍";
 "settings.developer.copy_realm.title" = "由 App 群組複製範圍至文件";
@@ -1255,6 +1263,13 @@ Home Assistant 為開源軟體、倡導隱私保護並於您的家中進行本�
 "share_extension.entered_placeholder" = "事件中的 'entered'";
 "share_extension.error.title" = "無法傳送";
 "shortcut_item.open_settings.title" = "開啟設定";
+"tags.allowed.delete_all" = "全部刪除";
+"tags.allowed.delete_all.confirm.button" = "全部刪除";
+"tags.allowed.delete_all.confirm.title" = "刪除全部已允許標籤？";
+"tags.allowed.empty" = "不允許標籤";
+"tags.allowed.footer" = "已允許的標籤可直接傳送至 Home Assistant，無需每次請求核准。向左滑動標籤即可將其刪除。";
+"tags.allowed.title" = "已允許標籤";
+"tags.title" = "標籤";
 "thread.active_operational_data_set.title" = "啟用操作型資料組";
 "thread.border_agent_id.title" = "Border Agent ID";
 "thread.credentials.share_credentials.no_credentials_message" = "請確定已使用 Apple 家庭中擁有者相同的 iCloud 帳號進行登入。";
